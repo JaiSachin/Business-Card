@@ -1,0 +1,23 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+  img{
+    height: 200px;
+    border-radius: 10px;
+}
+.card{
+    display: flex;
+    justify-content: space-around;
+    margin: 50px auto ;
+    width: 450px;
+    padding:30px 20px;
+    text-align: center;
+    color: #2b2839;
+    border-radius: 8px; 
+    border: 2px dashed #386348;
+    background-color: #ddebf8;
+    border-bottom:7px solid #386348;
+}
+.about{
+    align-self: center;
+}
